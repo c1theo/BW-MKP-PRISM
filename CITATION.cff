@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "BW-MKP-PRISM v2: Pure C++20 Exact Simplex LP, Balas-Zemel |rc_j| Core, Cooperative Surrogate GA and Hyperplane TPTEA Across All 270 Official OR-Library MKP Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-26
+license: CC-BY-4.0
+url: https://github.com/c1theo/BW-MKP-PRISM

@@ -1,0 +1,42 @@
+{
+  "mknapcb1.txt": {
+    "bytes": 77304,
+    "sha256": "53011406c49617c8fe0bd783cf4bd3f0552657a70d56529c926304f750d995c3"
+  },
+  "mknapcb2.txt": {
+    "bytes": 191006,
+    "sha256": "3a90938318e989d8706c5415df3716ea547806761a58bf282f899cfecf08ad90"
+  },
+  "mknapcb3.txt": {
+    "bytes": 380581,
+    "sha256": "163821f9990e1e408b7a550dad0f22f4be9195843123227b5f82b2d71e29a0fd"
+  },
+  "mknapcb4.txt": {
+    "bytes": 141092,
+    "sha256": "291183198f7842f52a40979283fac2f42e5cccbca500dada05d51fa36797a039"
+  },
+  "mknapcb5.txt": {
+    "bytes": 348511,
+    "sha256": "2b415ee9234415c2fe79af0cd0c445bed143e48982a995a6a1c020bb17810dbf"
+  },
+  "mknapcb6.txt": {
+    "bytes": 694810,
+    "sha256": "ba56d75ecae68e94581b477bd36b925034c04ee6e4b03876a816de9031a3e321"
+  },
+  "mknapcb7.txt": {
+    "bytes": 396480,
+    "sha256": "22442d9a0d32874c4fabb886ab8586e5b85bdf9d0a4d6624720d069b1591427d"
+  },
+  "mknapcb8.txt": {
+    "bytes": 979276,
+    "sha256": "2cd2e805dc7e7e3a2aff41e9bf3e527ca68682c6d877bddc6618efae82d944d2"
+  },
+  "mknapcb9.txt": {
+    "bytes": 1952658,
+    "sha256": "c834aef31173394b6d4b5651b0a1a2d0f0a597c27411203b367c51f26f11fe4a"
+  },
+  "mkcbres.txt": {
+    "bytes": 18543,
+    "sha256": "b7965362550910ce93220f0522a0f5dbd7e6e3ea30640576ba1359a4ddfe9607"
+  }
+}
